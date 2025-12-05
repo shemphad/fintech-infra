@@ -105,7 +105,7 @@ module "eks" {
   # Access entries (IAM Identity Center or user/role mapping)
   ##############################################
   access_entries = {
-    general = {
+    yemiA = {
       kubernetes_groups = ["eks-admins"]
       principal_arn     = "arn:aws:iam::418272782718:role/eks-access-role"
       policy_associations = [

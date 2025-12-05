@@ -20,7 +20,7 @@ variable "cluster_name" {
 
 variable "rolearn" {
   description = "Add admin role to the aws-auth configmap"
-  default     = "arn:aws:iam::418272782718:role/terraform-create-role"
+  default     = "arn:aws:iam::043310666010:role/terraform-create-role"
 }
 
 # ################################################################################
@@ -60,26 +60,26 @@ variable "instance_type" {
 variable "key_name" {
   description = "The key name for the instance"
   type        = string
-  default     = "key2"
+  default     = "key17"
 }
 
 #Amazon Certificate Manager
 variable "domain_name" {
   description = "Primary domain name for the certificate"
   type        = string
-  default     = "shemphadglobalconcept.com"
+  default     = "greathonour.click"
 }
 
 variable "san_domains" {
   description = "Subject alternative names for the certificate"
   type        = list(string)
-  default     = ["*.shemphadglobalconcept.com"]
+  default     = ["*.greathonour.click"]
 }
 
 variable "route53_zone_id" {
   description = "Route 53 Hosted Zone ID"
   type        = string
-  default     = "Z0417665P4L85VA3F3F6" # Replace with actual Route 53 Zone ID
+  default     = "Z0110818ODI9Y98LP91Y6" # Replace with actual Route 53 Zone ID
 }
 
 
@@ -87,7 +87,7 @@ variable "route53_zone_id" {
 
 variable "aws_account_id" {
   description = "AWS Account ID"
-  default     = "418272782718"
+  default     = "043310666010"
 }
 
 variable "repositories" {
